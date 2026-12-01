@@ -17,7 +17,7 @@
 html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 body{margin:0;background:#d9d4c6;color:var(--tinta);font:10.4pt/1.42 var(--serif);font-variant-numeric:lining-nums}
 .hoja{width:8.5in;height:11in;margin:16px auto;background:var(--hoja);padding:.42in .5in .38in;position:relative;overflow:hidden;
-  display:flex;flex-direction:column;gap:9px;box-shadow:0 6px 30px rgb(0 0 0 / .18)}
+  display:flex;flex-direction:column;gap:7px;box-shadow:0 6px 30px rgb(0 0 0 / .18)}
 @media print{ body{background:none} .hoja{margin:0;box-shadow:none;page-break-after:always} }
 @media screen and (max-width:860px){ .hoja{width:auto;height:auto;margin:0 0 12px;padding:20px 16px} .cols,.pasos,.dias{grid-template-columns:1fr!important} }
 h1,h2,h3{margin:0;line-height:1.15}
@@ -51,6 +51,8 @@ li::marker{color:var(--trigo);font-weight:700}
 .alerta b.t{color:var(--rojo)}
 .cambio{background:#ece6f4;border-left:5px solid #6a4c93;border-radius:0 10px 10px 0;padding:7px 12px}
 .cambio b.t{color:#6a4c93}
+.cambio ul{margin:2px 0 2px}
+.cambio li{margin:1px 0}
 .oro{background:var(--verde);color:var(--hoja);border-radius:12px;padding:9px 14px}
 .oro h2{color:var(--trigo-s);margin:0 0 4px}
 .oro ol{columns:2;column-gap:22px}
@@ -155,7 +157,12 @@ td:first-child{font-weight:700;color:var(--verde-2);white-space:nowrap;width:1%}
     </div>
   </div>
 
-  <div class="cambio"><b class="t">📢 Cambio de programa · Día 3, sábado 28 de noviembre.</b> Se cancelan la subida al Cofre de Perote y las visitas a productores de papa y de borregos. Ahora: desayuno a las <b>7:00</b>, salida a Tepeyahualco a las <b>8:30</b>, <b>Quesería Florecita Quesera</b> (San Roque), <b>Mieles Moratilla</b> (Juan Sarabia Pizarro, hacia las 12:30) y, si da tiempo, la <b>zona arqueológica de Cantona</b>. Se duerme otra vez en Perote. La app ya trae el día nuevo: ábrela con internet para que se actualice.</div>
+  <div class="cambio"><b class="t">📢 Cambios de programa</b>
+    <ul>
+      <li><b>Día 6, martes 1:</b> el <b>Museo de Historia Natural cobra 19 pesos</b> a estudiantes y profesores con <b>credencial vigente</b> (general 39). Llévalos en efectivo.</li>
+      <li><b>Día 8, jueves 3:</b> ya no se visita el Museo de la Evolución. <b>Salida de Chapingo a las 6:00</b>, sin desayuno antes (lleva algo ligero). 10:30 <b>Museo Hidromineral de Peñafiel</b> (registro en caseta; visita 11:00), 12:30 desayuno, 13:30 <b>Tehuacán Viejo (Ndachjian)</b> y, según el tiempo, las <b>salineras de Zapotitlán</b>.</li>
+    </ul>
+    <span class="peq">La app ya trae todo: ábrela con internet para que se actualice.</span></div>
 
   <div class="alerta"><b class="t">💾 Respaldo diario: no te lo saltes.</b> Al terminar cada día ve a <b>Cuaderno</b> → <span class="btn">Guardar respaldo</span> y guarda el archivo en Drive o mándatelo por WhatsApp. Si borras los datos del navegador, cambias de teléfono o lo pierdes, solo recuperas lo que respaldaste (con <b>«Restaurar respaldo»</b>).</div>
 
@@ -166,7 +173,6 @@ td:first-child{font-weight:700;color:var(--verde-2);white-space:nowrap;width:1%}
     <tr><td>No veo un cambio nuevo</td><td>Cierra la app por completo y vuélvela a abrir con internet: se actualiza sola.</td></tr>
     <tr><td>Se llenó la memoria</td><td>Haz tu respaldo, crea tu cuaderno en Word y libera espacio. Las fotos de «Tomar foto» ya van reducidas.</td></tr>
     <tr><td>No sé si se subió el reporte</td><td>En la página del día aparece <b>«Reporte enviado»</b> con la fecha. Si quedó pendiente, vuelve a enviarlo.</td></tr>
-    <tr><td>Quiero mis notas en la computadora</td><td>En <b>Cuaderno</b> toca <span class="btn">Crear mi cuaderno en Word</span>. Ahí van tus notas y fotos, día por día.</td></tr>
   </table>
 
   <div class="oro">
